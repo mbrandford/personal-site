@@ -24,20 +24,39 @@ export default function Home() {
 
   const projectsData = [
     {
+      year: "2026",
+      items: [
+        {
+          id: "2026-market-intelligence-tracker",
+          title: "Market intelligence tracker",
+          description:
+            "I lead Figma's market intelligence tracker, providing a company-wide assessment of where Figma stands in the market. By tracking how audience needs, brand perceptions, and competitors evolve over time, I give executives an ongoing evidence base for decisions about where to invest next.",
+          mediaSrc: "/projects/web/figma-brand.mp4",
+        },
+        {
+          id: "2026-figma-weave",
+          title: "Figma Weave",
+          description:
+            "I mapped the rapidly shifting landscape of image generation tools and defined the audience profiles and market opportunities for Weave. I translated that research into a marketing strategy and sales playbook to steer its next chapter of growth as a Figma company.",
+          mediaSrc: "/projects/web/figma-weave.mp4",
+        },
+      ],
+    },
+    {
       year: "2025",
       items: [
         {
           id: "2025-figma-make",
           title: "Figma Make",
           description:
-            "How can Figma Make stand out in a quickly-shifting landscape of prompt-to-prototype AI tools? I built an early market view of the prompt-to-prototype AI landscape by combining global research on awareness, adoption, and competitive perceptions, then translated those findings into positioning and product investment priorities.",
+            "I established an early understanding of the rapidly evolving, technically complex market for AI prototyping tools, identifying Figma's position, strengths, and competitive gaps. I turned that research into a playbook for where to invest and what to build next to keep Figma Make competitive.",
           mediaSrc: "/projects/web/figma-make.mp4",
         },
         {
           id: "2025-figma-sites",
           title: "Figma Sites",
           description:
-            "How should Figma Sites grow beyond experienced designers? I led market analysis and concept testing with new audiences to identify gaps and differentiation opportunities versus key competitors, then translated those findings into product strategy and roadmap direction.",
+            "I led market analysis and concept testing to define how Figma Sites could expand beyond experienced designers. By identifying unmet audience needs and gaps in competing products, I translated opportunities for differentiation into direction for product strategy and roadmap investment.",
           mediaSrc: "/projects/web/figma-sites.mp4",
         },
       ],
@@ -46,24 +65,17 @@ export default function Home() {
       year: "2024",
       items: [
         {
-          id: "2024-brand-tracker",
-          title: "Figma brand tracker",
-          description:
-            "What does Figma's target audience think about our brand and how are perceptions shifting? I lead Figma's ongoing brand tracker across priority roles, turning longitudinal data into a company-wide view of brand momentum, audience needs, and strategic investment implications.",
-          mediaSrc: "/projects/web/figma-brand.mp4",
-        },
-        {
           id: "2024-figma-slides",
           title: "Figma Slides",
           description:
-            "Where should Figma Slides compete in a market shaped by entrenched incumbents and fast-moving challengers? I led product strategy and positioning for launch, drawing on research into audience needs and the competitive landscape to clarify where we could win and where to prioritize resources.",
+            "I led product strategy and positioning for Figma Slides' launch in a category dominated by established competitors. I combined audience research and competitive analysis to define where the product could win, how to position it, and where to focus the team's resources.",
           mediaSrc: "/projects/web/figma-slides.mp4",
         },
         {
           id: "2024-figjam",
           title: "FigJam",
           description:
-            "How should FigJam evolve after the post-COVID reset in whiteboard software? I led research with enterprise teams and buyers to map the category, purchasing patterns, and whitespace opportunities, then used those insights to shape product focus, sales enablement, and team investment decisions.",
+            "I led research into enterprise workflows, buyer priorities, and purchasing behavior as the whiteboard software market reset after COVID. I translated that market understanding into recommendations for FigJam's product direction, sales enablement, and team investment priorities.",
           mediaSrc: "/projects/web/figjam.mp4",
         },
       ],
@@ -75,7 +87,7 @@ export default function Home() {
           id: "2023-dev-mode",
           title: "Dev Mode",
           description:
-            "How should we position Figma's first developer product for a new audience? I led concept testing with designers and developers ahead of launch, then translated those findings into sharper positioning, launch planning, and adoption expectations for the team.",
+            "I led concept testing with designers and developers to shape the launch of Figma's first developer product. The research informed Dev Mode's positioning for a new audience and gave the team an evidence base for launch planning and adoption expectations.",
           mediaSrc: "/projects/web/dev-mode.mp4",
         },
       ],
@@ -87,7 +99,7 @@ export default function Home() {
           id: "2022-figma-com",
           title: "Figma.com",
           description:
-            "How can we evolve our marketing site to better resonate with leads and convert prospects into users? I supported the Figma.com rebuild by running research sessions with target audiences to shape information hierarchy, language, and page flows, improving how the site communicates core value and drives conversion.",
+            "I brought audience research into the Figma.com rebuild to shape how the company communicates its value to prospective users. My research informed the site's information hierarchy, messaging, and page flows, connecting audience needs to the experience of discovering and evaluating Figma.",
           mediaSrc: "/projects/web/figmadotcom.mp4",
         },
       ],
@@ -99,7 +111,7 @@ export default function Home() {
           id: "2021-nike",
           title: "Nike.com search",
           description:
-            "What additional value can we deliver to shoppers through search? I led a cross-functional team across Engineering, Design, and Data Science to roadmap and ship improved results for the most common search intents.",
+            "I led a cross-functional team across engineering, design, and data science to set the roadmap and ship improvements to Nike.com search. We focused on shoppers' most common search intents, translating their needs into priorities for the search experience and the results it delivers.",
           mediaSrc: "/projects/web/nike-search.mp4",
         },
       ],
@@ -111,7 +123,7 @@ export default function Home() {
           id: "2020-waze",
           title: "Waze",
           description:
-            "What should Waze consider as it prepares to launch its carpool service internationally? I drove foundational audience and market understanding by developing global segmentation and a GTM strategy. I conducted interviews across three countries and ran a 12k-person survey to quantify needs and opportunity.",
+            "I developed global audience segmentation and go-to-market strategy for Waze's international carpool launch. Drawing on interviews across three countries and a 12,000-person survey, I quantified the market opportunity and identified the audience needs that should guide expansion.",
           mediaSrc: "/projects/web/waze.mp4",
         },
       ],
@@ -123,7 +135,7 @@ export default function Home() {
           id: "2019-google-assistant",
           title: "Google Assistant",
           description:
-            "How can Google grow and differentiate its AI assistant against first-movers Alexa and Siri? I identified the value propositions and use cases that resonated most for Google Assistant relative to competitors, and ran 30+ creative focus groups across the US.",
+            "I identified how Google Assistant could differentiate from Alexa and Siri through more than 30 creative focus groups across the US. I translated research on audience needs, use cases, and messaging into competitive positioning and value propositions for the product.",
           mediaSrc: "/projects/web/google-assistant.mp4",
         },
       ],
@@ -135,7 +147,7 @@ export default function Home() {
           id: "2018-google-cloud",
           title: "Google Cloud",
           description:
-            "How can Google Cloud compete against Microsoft Azure and AWS? I created international sales enablement strategy and competitive positioning for Google Cloud. I conducted ~80 customer interviews, then translated findings into a field narrative adopted by Sales teams across North America and EMEA.",
+            "I developed international sales enablement strategy and competitive positioning for Google Cloud against Microsoft Azure and AWS. Drawing on around 80 customer interviews, I created a sales narrative adopted by teams across North America and EMEA.",
           mediaSrc: "/projects/web/google-cloud.mp4",
         },
       ],
@@ -373,10 +385,13 @@ export default function Home() {
               About
             </h2>
             <p className="text-lg md:text-xl leading-relaxed text-neutral-800">
-              Hey, I'm Marcus. I run studies and build systems that translate user signals into product strategy.
+              Hey, I'm Marcus. I lead research into user needs and the competitive landscape to shape decisions on what products to build and how to bring them to market.
+            </p>
+            <p className="text-lg md:text-xl leading-relaxed text-neutral-800 pt-2">
+              I’m most interested in what happens when a new technology makes contact with the people it’s meant to serve. My work explores these intersections, and I partner across teams to shape technological breakthroughs into products that make an impact and stories that strike a chord.
             </p>
             <p className="text-sm leading-relaxed text-neutral-500 pt-2">
-               Currently: user researcher at <a href="https://figma.com" target="_blank" rel="noreferrer" className="underline underline-offset-2 hover:text-neutral-700">Figma</a>
+               Currently: staff researcher at <a href="https://figma.com" target="_blank" rel="noreferrer" className="underline underline-offset-2 hover:text-neutral-700">Figma</a>
                <br />
                Previously: <a href="https://nike.com" target="_blank" rel="noreferrer" className="underline underline-offset-2 hover:text-neutral-700">Nike</a>, <a href="https://haas.berkeley.edu" target="_blank" rel="noreferrer" className="underline underline-offset-2 hover:text-neutral-700">Berkeley Haas</a>, <a href="https://known.is" target="_blank" rel="noreferrer" className="underline underline-offset-2 hover:text-neutral-700">Known</a>
             </p>
@@ -388,15 +403,7 @@ export default function Home() {
               href="mailto:brandford.m@gmail.com"
               className="underline underline-offset-2 hover:text-neutral-700"
             >
-              email
-            </a>
-            <a
-              href="https://x.com/marcusxcb"
-              className="underline underline-offset-2 hover:text-neutral-700"
-              target="_blank"
-              rel="noreferrer"
-            >
-              twitter
+              Get in touch
             </a>
             <a
               href="https://www.linkedin.com/in/marcusbrandford/"
@@ -404,7 +411,15 @@ export default function Home() {
               target="_blank"
               rel="noreferrer"
             >
-              linkedin
+              LinkedIn
+            </a>
+            <a
+              href="https://x.com/marcusxcb"
+              className="underline underline-offset-2 hover:text-neutral-700"
+              target="_blank"
+              rel="noreferrer"
+            >
+              X / Twitter
             </a>
           </div>
 
@@ -416,7 +431,7 @@ export default function Home() {
           {/* Projects */}
           <section className="space-y-3 mt-8">
             <h2 className="text-sm font-medium uppercase tracking-[0.18em] text-neutral-500">
-              some projects
+              Selected work
             </h2>
 
             <div className="space-y-10">
@@ -451,8 +466,8 @@ export default function Home() {
                             {p.title}
                           </div>
                           <p
-                            className={`text-sm transition-colors duration-300 ease-out ${
-                              isActive ? "text-black" : "text-neutral-400"
+                            className={`text-sm leading-relaxed transition-colors duration-300 ease-out ${
+                              isActive ? "text-black" : "text-neutral-500"
                             }`}
                           >
                             {p.description}
@@ -508,10 +523,13 @@ export default function Home() {
               About
             </h2>
             <p className="text-lg leading-relaxed text-neutral-800">
-              Hey, I'm Marcus. I run studies and build systems that translate user signals into product strategy.
+              Hey, I'm Marcus. I lead research into user needs and the competitive landscape to shape decisions on what products to build and how to bring them to market.
+            </p>
+            <p className="text-lg leading-relaxed text-neutral-800 pt-2">
+              I’m most interested in what happens when a new technology makes contact with the people it’s meant to serve. My work explores these intersections, and I partner across teams to shape technological breakthroughs into products that make an impact and stories that strike a chord.
             </p>
             <p className="text-sm leading-relaxed text-neutral-500 pt-2">
-               Currently: user researcher at <a href="https://figma.com" target="_blank" rel="noreferrer" className="underline underline-offset-2 hover:text-neutral-700">Figma</a>
+               Currently: staff researcher at <a href="https://figma.com" target="_blank" rel="noreferrer" className="underline underline-offset-2 hover:text-neutral-700">Figma</a>
                <br />
                Previously: <a href="https://nike.com" target="_blank" rel="noreferrer" className="underline underline-offset-2 hover:text-neutral-700">Nike</a>, <a href="https://haas.berkeley.edu" target="_blank" rel="noreferrer" className="underline underline-offset-2 hover:text-neutral-700">Berkeley Haas</a>, <a href="https://known.is" target="_blank" rel="noreferrer" className="underline underline-offset-2 hover:text-neutral-700">Known</a>
             </p>
@@ -523,15 +541,7 @@ export default function Home() {
               href="mailto:brandford.m@gmail.com"
               className="underline underline-offset-2 hover:text-neutral-700"
             >
-              email
-            </a>
-            <a
-              href="https://x.com/marcusxcb"
-              className="underline underline-offset-2 hover:text-neutral-700"
-              target="_blank"
-              rel="noreferrer"
-            >
-              twitter
+              Get in touch
             </a>
             <a
               href="https://www.linkedin.com/in/marcusbrandford/"
@@ -539,7 +549,15 @@ export default function Home() {
               target="_blank"
               rel="noreferrer"
             >
-              linkedin
+              LinkedIn
+            </a>
+            <a
+              href="https://x.com/marcusxcb"
+              className="underline underline-offset-2 hover:text-neutral-700"
+              target="_blank"
+              rel="noreferrer"
+            >
+              X / Twitter
             </a>
           </div>
 
@@ -559,7 +577,7 @@ export default function Home() {
         {/* Sticky Projects Header */}
         <div className={`sticky top-[34px] z-10 bg-white px-6 py-2 transition-opacity duration-300 ${isFooterVisible ? 'opacity-0' : 'opacity-100'}`}>
           <div className="text-sm font-medium uppercase tracking-[0.18em] text-neutral-500">
-            some projects
+            Selected work
           </div>
         </div>
 

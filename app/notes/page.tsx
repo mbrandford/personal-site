@@ -3,16 +3,9 @@ export default function Notes() {
     <div>
       <h1 className="text-4xl font-bold mb-6">Notes</h1>
       <div className="space-y-4">
-        <a
-          href="/notes/ai-native-software-engineering-log"
-          className="block p-4 border border-gray-200 rounded-lg hover:border-gray-400 hover:bg-gray-50 transition-colors"
-        >
-          <h2 className="text-xl font-semibold mb-2">
-            AI-Native Software Engineering Log
-          </h2>
-        </a>
+        <p className="text-gray-700 leading-relaxed">No notes published yet.</p>
+        <a href="/" className="inline-block underline underline-offset-2">Explore my work</a>
       </div>
     </div>
   );
 }
-

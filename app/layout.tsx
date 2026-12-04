@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Marcus Brandford",
-  description: "UX researcher exploring the next paradigm of software engineering",
+  title: "Marcus Brandford — Staff Researcher at Figma",
+  description: "Staff researcher at Figma. I lead research into user needs and the competitive landscape to shape product, marketing, and sales strategy.",
 };
 
 export default function RootLayout({
